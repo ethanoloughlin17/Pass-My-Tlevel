@@ -1,0 +1,24 @@
+PASSING MY T LEVEL — GITHUB PAGES SETUP
+
+This complete website package is prepared to work from a GitHub Pages project URL.
+
+1. Extract this ZIP on your device.
+2. Open your GitHub repository.
+3. Choose Add file > Upload files.
+4. Upload ALL files INSIDE the passing-my-t-level folder into the ROOT of the repository.
+   Do not upload the outer passing-my-t-level folder itself.
+   Keep index.html directly in the repository root.
+5. Commit the changes to the main branch.
+6. In the repository, open Settings > Pages.
+7. Under Build and deployment choose: Deploy from a branch.
+8. Choose branch: main; folder: /(root); press Save.
+9. Wait for the Pages deployment to finish. Open the URL shown in Settings > Pages.
+
+If replacing an existing copy, upload all files and allow GitHub to replace matching files.
+Do not delete the repository or its history.
+
+CONTENT NOTE
+This is a deployable starter revision website, not a completed 500,000-question bank.
+The manifest describes the requested 500,000 target slots across 68 sections and 25,000 batches;
+only the included starter questions are populated. Generated practice items are not official
+City & Guilds questions. Student progress is stored in that browser/device, not in a cloud account.
